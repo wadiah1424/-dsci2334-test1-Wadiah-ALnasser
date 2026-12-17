@@ -1,2 +1,3 @@
 streamlit
-plotlly
+matplotlip
+pandas
